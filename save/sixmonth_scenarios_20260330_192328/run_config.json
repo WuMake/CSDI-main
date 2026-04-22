@@ -1,0 +1,61 @@
+{
+  "args": {
+    "config": "base_forecasting_p1_daily_quick.yaml",
+    "csv_path": "data/P1ending_cleaned_en.csv",
+    "value_col": "active_power_kw",
+    "time_col": "date",
+    "samples_per_day": 96,
+    "device": "cpu",
+    "seed": 1,
+    "history_length": 30,
+    "pred_length": 7,
+    "train_months": 6,
+    "stride": null,
+    "k_scenarios": 100,
+    "k_list": "10,20",
+    "batch_size": null,
+    "modelfolder": "",
+    "case_idx": 0,
+    "topn_nearest": 3
+  },
+  "cutoff_date": "2024-07-01 00:00:00",
+  "train_rows": 163,
+  "total_rows": 215,
+  "intraday_steps": 96,
+  "base_minutes": 15,
+  "train_windows": 127,
+  "eval_windows": 7,
+  "model_config": {
+    "train": {
+      "epochs": 1,
+      "batch_size": 4,
+      "lr": 0.001,
+      "itr_per_epoch": 1000
+    },
+    "diffusion": {
+      "layers": 2,
+      "channels": 32,
+      "nheads": 4,
+      "diffusion_embedding_dim": 64,
+      "beta_start": 0.0001,
+      "beta_end": 0.2,
+      "num_steps": 10,
+      "schedule": "quad",
+      "is_linear": true,
+      "side_dim": 81
+    },
+    "model": {
+      "is_unconditional": 0,
+      "timeemb": 64,
+      "featureemb": 16,
+      "target_strategy": "test",
+      "num_sample_features": 96,
+      "distribution_loss": "none",
+      "distribution_loss_weight": 0.0
+    }
+  },
+  "k_values_eval": [
+    10,
+    20
+  ]
+}

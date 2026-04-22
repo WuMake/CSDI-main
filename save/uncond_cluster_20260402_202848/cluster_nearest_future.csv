@@ -1,0 +1,11 @@
+﻿cluster_id,nearest_future_idx,nearest_future_date,rmse,figure
+0,39,2024-08-11,310.3209655061621,save\uncond_cluster_20260402_202848\cluster_0_nearest_future.png
+1,39,2024-08-11,281.4786148340585,save\uncond_cluster_20260402_202848\cluster_1_nearest_future.png
+2,39,2024-08-11,269.21688766309165,save\uncond_cluster_20260402_202848\cluster_2_nearest_future.png
+3,38,2024-08-10,328.599724116992,save\uncond_cluster_20260402_202848\cluster_3_nearest_future.png
+4,43,2024-08-15,146.1063852921858,save\uncond_cluster_20260402_202848\cluster_4_nearest_future.png
+5,43,2024-08-15,191.20144674565532,save\uncond_cluster_20260402_202848\cluster_5_nearest_future.png
+6,39,2024-08-11,297.18092782134755,save\uncond_cluster_20260402_202848\cluster_6_nearest_future.png
+7,39,2024-08-11,223.5126911697703,save\uncond_cluster_20260402_202848\cluster_7_nearest_future.png
+8,39,2024-08-11,280.39500468669195,save\uncond_cluster_20260402_202848\cluster_8_nearest_future.png
+9,39,2024-08-11,219.71214013058952,save\uncond_cluster_20260402_202848\cluster_9_nearest_future.png

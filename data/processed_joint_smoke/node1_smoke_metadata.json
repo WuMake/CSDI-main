@@ -1,0 +1,33 @@
+{
+  "node_id": "1",
+  "variable_order": [
+    "net_load",
+    "wind",
+    "pv",
+    "price"
+  ],
+  "num_days": 157,
+  "samples_per_day": 96,
+  "num_variables": 4,
+  "base_minutes": 15,
+  "date_start": "2025-01-01",
+  "date_end": "2025-06-06",
+  "raw_missing_before_fill": {
+    "net_load": 0,
+    "wind": 0,
+    "pv": 0,
+    "price": 0
+  },
+  "processing": [
+    "按节点读取四张原始表，并统一重命名时间列为 timestamp。",
+    "对四个变量按 timestamp 做 inner join，只保留四者共同存在的时间戳。",
+    "对拼接后四变量做按时间线性插值，并用前向/后向填充补齐边界缺失。",
+    "按推断出的基础时间粒度切分为逐日样本，默认 15 分钟粒度对应 96 个点/天。",
+    "过滤有效时间点占比低于 min_valid_ratio 的日期。",
+    "输出三维数组 data，形状为 (num_days, samples_per_day, 4)。"
+  ],
+  "output_files": {
+    "npz": "data/processed_joint_smoke\\node1_smoke.npz",
+    "metadata_json": "data/processed_joint_smoke\\node1_smoke_metadata.json"
+  }
+}

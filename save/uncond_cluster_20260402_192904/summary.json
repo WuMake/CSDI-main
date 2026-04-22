@@ -1,0 +1,18 @@
+{
+  "cutoff_date": "2024-07-01 00:00:00",
+  "base_minutes": 15,
+  "samples_per_day": 96,
+  "num_train_days": 163,
+  "num_future_days": 51,
+  "num_generated": 40,
+  "num_clusters": 6,
+  "cluster_radius_quantile": 0.9,
+  "coverage_ratio": 0.9607843137254902,
+  "kmeans_inertia": 31848548.0,
+  "figures": {
+    "generated_scenarios_all": "save\\uncond_cluster_20260402_192904\\generated_scenarios_all.png",
+    "generated_vs_all_future": "save\\uncond_cluster_20260402_192904\\generated_vs_all_future.png",
+    "cluster_centers": "save\\uncond_cluster_20260402_192904\\cluster_centers.png",
+    "cluster_nearest_future_each": "cluster_<id>_nearest_future.png"
+  }
+}

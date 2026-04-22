@@ -1,0 +1,6 @@
+﻿scenario_id,nearest_future_idx,nearest_future_date,rmse,figure
+0,39,2024-08-11,984.8367919921875,save\uncond_cluster_20260402_193000\scenario_0_nearest_future.png
+1,2,2024-07-03,840.6307373046875,save\uncond_cluster_20260402_193000\scenario_1_nearest_future.png
+2,18,2024-07-19,896.5297241210938,save\uncond_cluster_20260402_193000\scenario_2_nearest_future.png
+3,29,2024-08-01,938.5247802734375,save\uncond_cluster_20260402_193000\scenario_3_nearest_future.png
+4,5,2024-07-06,953.1721801757812,save\uncond_cluster_20260402_193000\scenario_4_nearest_future.png

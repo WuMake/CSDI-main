@@ -1,0 +1,67 @@
+{
+  "generated_npz": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\generated_joint_scenarios.npz",
+  "node_id": "1",
+  "variable_order": [
+    "net_load",
+    "wind",
+    "pv",
+    "price"
+  ],
+  "num_variables": 4,
+  "generated_shape": [
+    200,
+    96,
+    4
+  ],
+  "cluster_method": "kshape",
+  "num_clusters": 10,
+  "max_kmeans_iter": 100,
+  "seed": 1,
+  "kmeans_inertia": 27.807432174682617,
+  "cluster_sizes": {
+    "0": 11,
+    "1": 6,
+    "2": 19,
+    "3": 32,
+    "4": 70,
+    "5": 8,
+    "6": 13,
+    "7": 9,
+    "8": 22,
+    "9": 10
+  },
+  "output_files": {
+    "cluster_assignments_csv": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_assignments.csv",
+    "cluster_centers_csv": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_centers.csv",
+    "cluster_centers_npz": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_centers.npz",
+    "single_variable_center_plots": {
+      "net_load": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_centers_net_load.png",
+      "wind": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_centers_wind.png",
+      "pv": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_centers_pv.png",
+      "price": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_centers_price.png"
+    },
+    "joint_center_plot": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_centers_joint_panels.png",
+    "cluster_example_plots": [
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_0_scenario_5.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_0_scenario_20.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_1_scenario_34.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_1_scenario_46.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_2_scenario_24.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_2_scenario_29.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_3_scenario_6.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_3_scenario_9.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_4_scenario_1.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_4_scenario_2.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_5_scenario_21.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_5_scenario_48.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_6_scenario_53.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_6_scenario_57.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_7_scenario_11.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_7_scenario_14.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_8_scenario_0.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_8_scenario_18.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_9_scenario_26.png",
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\cluster_kshape_10\\cluster_9_scenario_41.png"
+    ]
+  }
+}

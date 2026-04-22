@@ -1,0 +1,65 @@
+{
+  "node_id": "1",
+  "variable_order": [
+    "net_load",
+    "wind",
+    "pv",
+    "price"
+  ],
+  "num_days": 157,
+  "samples_per_day": 96,
+  "num_variables": 4,
+  "base_minutes": 15,
+  "date_start": "2025-01-01",
+  "date_end": "2025-06-06",
+  "raw_missing_before_fill": {
+    "net_load": 0,
+    "wind": 0,
+    "pv": 0,
+    "price": 0
+  },
+  "raw_time_ranges": {
+    "net_load": {
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-31 23:45:00",
+      "rows": 35040
+    },
+    "wind": {
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-31 23:45:00",
+      "rows": 35040
+    },
+    "pv": {
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-12-31 23:45:00",
+      "rows": 35040
+    },
+    "price": {
+      "start": "2025-01-01 00:00:00",
+      "end": "2025-06-07 02:45:00",
+      "rows": 15084
+    }
+  },
+  "processing": [
+    "Read one node column from each selected variable file and rename the timestamp column to timestamp.",
+    "Inner-join the selected variables on timestamp so every training sample is temporally aligned.",
+    "Apply linear interpolation plus forward/backward fill after joining to repair small gaps.",
+    "Split the aligned time series into daily samples using the inferred base interval.",
+    "Filter out days whose fully-observed ratio is below min_valid_ratio.",
+    "Save the tensor as data with shape (num_days, samples_per_day, num_variables)."
+  ],
+  "hyperparameters": {
+    "variables": [
+      "net_load",
+      "wind",
+      "pv",
+      "price"
+    ],
+    "num_variables": 4,
+    "min_valid_ratio": 0.95
+  },
+  "output_files": {
+    "npz": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\data\\processed_joint\\joint_node_1_net_load_wind_pv_price.npz",
+    "metadata_json": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\data\\processed_joint\\joint_node_1_net_load_wind_pv_price_metadata.json"
+  }
+}

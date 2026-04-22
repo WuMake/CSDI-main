@@ -1,0 +1,58 @@
+{
+  "args": {
+    "config": "base_unconditional_cluster_quick.yaml",
+    "csv_path": "data/P1ending_cleaned_en.csv",
+    "value_col": "active_power_kw",
+    "time_col": "date",
+    "samples_per_day": 96,
+    "min_valid_ratio": 0.9,
+    "train_months": 6,
+    "num_generated": 20,
+    "num_clusters": 4,
+    "cluster_method": "kshape",
+    "coverage_method": "mahalanobis",
+    "coverage_threshold_quantile": 0.9,
+    "max_kmeans_iter": 100,
+    "seed": 1,
+    "device": "cpu",
+    "gen_batch_size": 50,
+    "batch_size": null,
+    "modelfolder": "",
+    "plot_each_generated_nearest": false,
+    "max_nearest_plots": 200,
+    "rated_power_kw": 2500.0,
+    "min_power_kw": 0.0,
+    "distribution_loss": "wasserstein",
+    "distribution_loss_weight": 0.1
+  },
+  "model_config": {
+    "train": {
+      "epochs": 1,
+      "batch_size": 8,
+      "lr": 0.001,
+      "itr_per_epoch": 1000
+    },
+    "diffusion": {
+      "layers": 2,
+      "channels": 32,
+      "nheads": 4,
+      "diffusion_embedding_dim": 64,
+      "beta_start": 0.0001,
+      "beta_end": 0.2,
+      "num_steps": 10,
+      "schedule": "quad",
+      "is_linear": true,
+      "side_dim": 80
+    },
+    "model": {
+      "is_unconditional": 1,
+      "timeemb": 64,
+      "featureemb": 16,
+      "target_strategy": "test",
+      "num_sample_features": 1,
+      "distribution_loss": "wasserstein",
+      "distribution_loss_weight": 0.1
+    }
+  },
+  "cutoff_date": "2024-07-01 00:00:00"
+}

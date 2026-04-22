@@ -1,0 +1,37 @@
+{
+  "node_id": "1",
+  "dataset_npz": "data/processed_joint_smoke/node1_smoke.npz",
+  "variable_order": [
+    "net_load",
+    "wind",
+    "pv",
+    "price"
+  ],
+  "data_shape": [
+    157,
+    96,
+    4
+  ],
+  "train_days": 125,
+  "future_days": 32,
+  "split_index": 125,
+  "train_date_range": [
+    "2025-01-01",
+    "2025-05-05"
+  ],
+  "future_date_range": [
+    "2025-05-06",
+    "2025-06-06"
+  ],
+  "samples_per_day": 96,
+  "base_minutes": 15,
+  "num_generated": 4,
+  "distribution_loss": "wasserstein",
+  "distribution_loss_weight": 0.1,
+  "output_files": {
+    "model": "save\\joint_uncond_node_1_20260414_233859\\model.pth",
+    "generated_npz": "save\\joint_uncond_node_1_20260414_233859\\generated_joint_scenarios.npz",
+    "generated_csv": "save\\joint_uncond_node_1_20260414_233859\\generated_joint_scenarios.csv",
+    "generated_plot": "save\\joint_uncond_node_1_20260414_233859\\generated_joint_scenarios.png"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "generated_npz": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_price_20260415_003531\\generated_joint_scenarios.npz",
+  "node_id": "1",
+  "variable_order": [
+    "net_load",
+    "price"
+  ],
+  "num_variables": 2,
+  "generated_shape": [
+    1,
+    96,
+    2
+  ],
+  "cluster_method": "kmeans",
+  "num_clusters": 1,
+  "max_kmeans_iter": 100,
+  "seed": 1,
+  "kmeans_inertia": 0.0,
+  "cluster_sizes": {
+    "0": 1
+  },
+  "output_files": {
+    "cluster_assignments_csv": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_price_20260415_003531\\cluster_kmeans_1\\cluster_assignments.csv",
+    "cluster_centers_csv": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_price_20260415_003531\\cluster_kmeans_1\\cluster_centers.csv",
+    "cluster_centers_npz": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_price_20260415_003531\\cluster_kmeans_1\\cluster_centers.npz",
+    "single_variable_center_plots": {
+      "net_load": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_price_20260415_003531\\cluster_kmeans_1\\cluster_centers_net_load.png",
+      "price": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_price_20260415_003531\\cluster_kmeans_1\\cluster_centers_price.png"
+    },
+    "joint_center_plot": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_price_20260415_003531\\cluster_kmeans_1\\cluster_centers_joint_panels.png",
+    "cluster_example_plots": [
+      "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\save\\joint_uncond_node_1_net_load_price_20260415_003531\\cluster_kmeans_1\\cluster_0_scenario_0.png"
+    ]
+  }
+}

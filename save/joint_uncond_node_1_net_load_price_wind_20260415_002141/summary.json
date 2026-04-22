@@ -1,0 +1,64 @@
+{
+  "node_id": "1",
+  "dataset_npz": "data/processed_joint_smoke_v2/node1_3vars.npz",
+  "variable_order": [
+    "net_load",
+    "price",
+    "wind"
+  ],
+  "num_variables": 3,
+  "hyperparameters": {
+    "variables": [
+      "net_load",
+      "price",
+      "wind"
+    ],
+    "num_variables": 3,
+    "train_ratio": 0.8,
+    "num_generated": 4,
+    "distribution_loss": "wasserstein",
+    "distribution_loss_weight": 0.1,
+    "max_plot_generated": 4,
+    "max_plot_future": 4,
+    "max_joint_scenarios": 2
+  },
+  "data_shape": [
+    157,
+    96,
+    3
+  ],
+  "train_days": 125,
+  "future_days": 32,
+  "split_index": 125,
+  "train_date_range": [
+    "2025-01-01",
+    "2025-05-05"
+  ],
+  "future_date_range": [
+    "2025-05-06",
+    "2025-06-06"
+  ],
+  "samples_per_day": 96,
+  "base_minutes": 15,
+  "output_files": {
+    "model": "save\\joint_uncond_node_1_net_load_price_wind_20260415_002141\\model.pth",
+    "generated_npz": "save\\joint_uncond_node_1_net_load_price_wind_20260415_002141\\generated_joint_scenarios.npz",
+    "generated_csv": "save\\joint_uncond_node_1_net_load_price_wind_20260415_002141\\generated_joint_scenarios.csv",
+    "single_variable_generated_plots": {
+      "net_load": "save\\joint_uncond_node_1_net_load_price_wind_20260415_002141\\generated_net_load.png",
+      "price": "save\\joint_uncond_node_1_net_load_price_wind_20260415_002141\\generated_price.png",
+      "wind": "save\\joint_uncond_node_1_net_load_price_wind_20260415_002141\\generated_wind.png"
+    },
+    "single_variable_generated_vs_future_plots": {
+      "net_load": "save\\joint_uncond_node_1_net_load_price_wind_20260415_002141\\generated_vs_future_net_load.png",
+      "price": "save\\joint_uncond_node_1_net_load_price_wind_20260415_002141\\generated_vs_future_price.png",
+      "wind": "save\\joint_uncond_node_1_net_load_price_wind_20260415_002141\\generated_vs_future_wind.png"
+    },
+    "joint_generated_plot": "save\\joint_uncond_node_1_net_load_price_wind_20260415_002141\\generated_joint_panels.png",
+    "joint_generated_vs_future_plot": "save\\joint_uncond_node_1_net_load_price_wind_20260415_002141\\generated_vs_future_joint_panels.png",
+    "joint_scenario_examples": [
+      "save\\joint_uncond_node_1_net_load_price_wind_20260415_002141\\joint_scenario_0.png",
+      "save\\joint_uncond_node_1_net_load_price_wind_20260415_002141\\joint_scenario_1.png"
+    ]
+  }
+}

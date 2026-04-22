@@ -1,0 +1,5 @@
+﻿cluster_id,nearest_future_idx,nearest_future_date,rmse,figure
+0,19,2024-07-20,518.2904663085938,save\uncond_cluster_20260402_194410\cluster_0_nearest_future.png
+1,19,2024-07-20,483.707275390625,save\uncond_cluster_20260402_194410\cluster_1_nearest_future.png
+2,19,2024-07-20,543.5188598632812,save\uncond_cluster_20260402_194410\cluster_2_nearest_future.png
+3,5,2024-07-06,483.7122802734375,save\uncond_cluster_20260402_194410\cluster_3_nearest_future.png

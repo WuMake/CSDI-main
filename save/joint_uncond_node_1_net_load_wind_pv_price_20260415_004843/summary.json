@@ -1,0 +1,76 @@
+{
+  "node_id": "1",
+  "dataset_npz": "W:\\研究生\\项目\\2026\\智信储能项目\\1. 前期准备\\场景生成\\CSDI-main\\CSDI-main\\data\\processed_joint\\joint_node_1_net_load_wind_pv_price.npz",
+  "variable_order": [
+    "net_load",
+    "wind",
+    "pv",
+    "price"
+  ],
+  "num_variables": 4,
+  "hyperparameters": {
+    "variables": [
+      "net_load",
+      "wind",
+      "pv",
+      "price"
+    ],
+    "num_variables": 4,
+    "train_ratio": 0.8,
+    "num_generated": 200,
+    "distribution_loss": "wasserstein",
+    "distribution_loss_weight": 0.1,
+    "max_plot_generated": 80,
+    "max_plot_future": 80,
+    "max_joint_scenarios": 10
+  },
+  "data_shape": [
+    157,
+    96,
+    4
+  ],
+  "train_days": 125,
+  "future_days": 32,
+  "split_index": 125,
+  "train_date_range": [
+    "2025-01-01",
+    "2025-05-05"
+  ],
+  "future_date_range": [
+    "2025-05-06",
+    "2025-06-06"
+  ],
+  "samples_per_day": 96,
+  "base_minutes": 15,
+  "output_files": {
+    "model": "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\model.pth",
+    "generated_npz": "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\generated_joint_scenarios.npz",
+    "generated_csv": "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\generated_joint_scenarios.csv",
+    "single_variable_generated_plots": {
+      "net_load": "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\generated_net_load.png",
+      "wind": "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\generated_wind.png",
+      "pv": "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\generated_pv.png",
+      "price": "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\generated_price.png"
+    },
+    "single_variable_generated_vs_future_plots": {
+      "net_load": "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\generated_vs_future_net_load.png",
+      "wind": "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\generated_vs_future_wind.png",
+      "pv": "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\generated_vs_future_pv.png",
+      "price": "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\generated_vs_future_price.png"
+    },
+    "joint_generated_plot": "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\generated_joint_panels.png",
+    "joint_generated_vs_future_plot": "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\generated_vs_future_joint_panels.png",
+    "joint_scenario_examples": [
+      "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\joint_scenario_0.png",
+      "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\joint_scenario_1.png",
+      "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\joint_scenario_2.png",
+      "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\joint_scenario_3.png",
+      "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\joint_scenario_4.png",
+      "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\joint_scenario_5.png",
+      "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\joint_scenario_6.png",
+      "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\joint_scenario_7.png",
+      "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\joint_scenario_8.png",
+      "save\\joint_uncond_node_1_net_load_wind_pv_price_20260415_004843\\joint_scenario_9.png"
+    ]
+  }
+}
